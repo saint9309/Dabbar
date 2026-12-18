@@ -2,7 +2,7 @@
 
 ## Decisión 001 · Mantener un producto independiente
 
-Dabbar tiene su propio repositorio, ciclo de versiones, almacenamiento y permisos. No depende de Shbila, de agentes personales ni de sus memorias. El prototipo publicado conserva su origen y su almacenamiento. Una versión nueva debe demostrar compatibilidad antes de reemplazarlo.
+Dabbar tiene su propio repositorio, ciclo de versiones, almacenamiento y permisos. No depende de Shvila, de agentes personales ni de sus memorias. El prototipo publicado conserva su origen y su almacenamiento. Una versión nueva debe demostrar compatibilidad antes de reemplazarlo.
 
 ## Qué pertenece a cada sistema
 
